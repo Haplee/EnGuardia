@@ -1,0 +1,6 @@
+{
+  "name": "EnGuardia",
+  "description": "Tu guardián offline contra estafas. Analiza SMS, WhatsApp y enlaces 100% en local sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
